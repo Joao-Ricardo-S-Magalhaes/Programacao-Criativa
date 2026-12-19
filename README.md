@@ -10,5 +10,5 @@ Artefatos feitos para o curso de Programação Criativa da UFRJ (EEL880-Top Esp 
 - [Mosaico aleatório com Tsuru](./mosaico-com-tsuru/) — Mosaico aleatório usando primitivas 2D com um Tsuru central em origami.
 - [Objetos geométricos e irradiações](./objetos-geometricos-e-irradiacoes/) — Sketch 3D com discos concêntricos e um cubo girando em torno de um mesmo ponto.
 - [Partículas em movimento](./particulas-em-movimento/) — Sketch 3D em WebGL de partículas que mudam de cor junto com seus rastros.
-- [Tipografia FFXIV](./tipografia-ffxiv/) — Transformações em imagens aleatórias (cópia de `transformacoes-em-imagens-aleatorias`).
+- [Tipografia FFXIV](./tipografia-ffxiv/) — Sketch tipográfico que forma a sigla FFXIV usando a famosa frase do free trial do jogo.
 - [Transformações em imagens aleatórias](./transformacoes-em-imagens-aleatorias/) — Sketch que busca imagens aleatórias do Lorem Picsum e oferece 3 transformações simultâneas.

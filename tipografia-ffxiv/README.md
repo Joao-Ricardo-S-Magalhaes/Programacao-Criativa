@@ -1,11 +1,11 @@
 ---
-title: Transformações em imagens aleatórias
-tags: [AI, chatGPT, generative, transformations, images]
-collection: artefato da semana/8
+title: Tipografia FFXIV
+tags: [generative, chatGPT, topography]
+collection: artefato da semana/7
 ---
 
-Um sketch feito pelo ChatGPT que pega uma imagem aleatória do Lorem Picsum e te dá 3 opções de transformações que podem ser utilizadas simultaneamente e um botão para buscar uma nova imagem.
+Um sketch feito pelo ChatGPT que é criado a sigla do jogo Final Fantasy XIV com as palavras de uma famosa frase conhecida pela comunidade.
 
-Primeiro prompt feito: "utilizando os conceitos dos slides a seguir me dê ideias de conjuntos de transformações interessantes para por em imagens aleatórias https://esperanc.github.io/SlideDown/index.html?p=7%20-%20Imagem&f=https%3A%2F%2Fesperanc.github.io%2FCreativeCoding2026"
+Primeiro prompt feito: "Gostaria de fazer um código em p5 de uma tipografia que fica escrito FFXIV e as letras são formadas escrito isso com a fonte do jogo Final Fantasy FFXIV: Have you heard of the critically acclaimed MMORPG FFXIV? With an expanded free trial which you can play through the entirety of A Realm Reborn, Heavensward, Stormblood, and the award-winning Shadowbringers expansion up to level 80 for free with no restrictions on playtime?"
 
 Autor: Joao Ricardo S. Magalhaes
